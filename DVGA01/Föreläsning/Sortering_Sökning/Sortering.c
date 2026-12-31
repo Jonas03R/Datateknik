@@ -8,7 +8,7 @@ void sort(unsigned list[], unsigned length) {
 
     do {
         has_swapped = false;
-        for (i = 0, i < length - 1; i++) {
+        for (i = 0; i < length - 1; i++) {
             if (list[i] > list[i + 1]) {
                 tmp = list[i];
                 list[i] = list[i + 1];
@@ -20,8 +20,8 @@ void sort(unsigned list[], unsigned length) {
 }
 
 int main() {
-    unsigned i = 0
-    unsigned list[] = {100, 50, 25, 200}
+    unsigned i = 0;
+    unsigned list[] = {100, 50, 25, 200};
 
     printf("Before sort: ");
     for (i = 0; i < 4; i++) {
@@ -36,7 +36,7 @@ int main() {
 
     sort(list, 4);
 
-    printf("After sort:")
+    printf("After sort:");
         for (i = 0; i < 4; i++) {
         if (i < 3) {
             prinf("%u, ", list[i]);
