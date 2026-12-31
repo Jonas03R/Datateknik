@@ -17,7 +17,17 @@ Grundläggande behörighet samt Matematik 4/Matematik E, Fysik 2 och Kemi 1.
 
 **Examination**: Examination sker oftast vid slutet av varje kurs, delkurs eller moment.
 
-Programmets studiegång:
+**Programmets studiegång**:
+
+**Termin 1**:
+
+[Matematisk grundkurs](https://www.kau.se/utbildning/program-och-kurser/kurser/MAGA51)
+
+[Programeringsteknik](https://www.kau.se/utbildning/program-och-kurser/kurser/DVGA01)
+
+[Analys och Geometri](https://www.kau.se/utbildning/program-och-kurser/kurser/MAGA52)
+
+[Experimentell problemlösning för datavetare](https://www.kau.se/utbildning/program-och-kurser/kurser/FYGA55)
 
 ## Efter utbildningen
 
