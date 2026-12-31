@@ -26,9 +26,10 @@ höstterminen 2017 vid Karlstads universitet.
 Grundläggande behörighet samt Matematik D eller motsvarande.
 Grundläggande behörighet samt Matematik 3c eller motsvarande.
 
-**Lärandemål**
+**Lärandemål**:
 
 Efter avslutad kurs skall studenten kunna
+
 - redogöra för en dators uppbyggnad och funktion
 - använda en programmeringsmiljö för att kompilera och köra enklare program,
 - självständigt utforma enklare program i ett högnivåspråk
